@@ -12920,5 +12920,109 @@
    900,
    53712
   ]
+ },
+ "https://cdn.beautyblossomth.kr/hk/common/%EB%B0%94%EB%B9%84%ED%86%A1_%EC%96%B4%EC%9B%8C%EC%A6%88%20(2).jpg": {
+  "file": "%EB%B0%94%EB%B9%84%ED%86%A1_%EC%96%B4%EC%9B%8C%EC%A6%88%20(2).webp",
+  "orig": [
+   1080,
+   1350,
+   154863
+  ],
+  "opt": [
+   720,
+   900,
+   51396
+  ]
+ },
+ "https://cdn.beautyblossomth.kr/hk/common/%ED%86%B5%ED%95%A9_%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4_%EA%B2%A8%EC%9A%B8%EC%8B%9C%EC%A6%8C_HK_3%EC%9E%A5-1.png": {
+  "file": "%ED%86%B5%ED%95%A9_%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4_%EA%B2%A8%EC%9A%B8%EC%8B%9C%EC%A6%8C_HK_3%EC%9E%A5-1.webp",
+  "orig": [
+   1080,
+   1350,
+   930309
+  ],
+  "opt": [
+   720,
+   900,
+   49468
+  ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261203/0fd41a786a9c2.jpg": {
+  "file": "0fd41a786a9c2.webp",
+  "orig": [
+   747,
+   934,
+   129333
+  ],
+  "opt": [
+   720,
+   900,
+   49604
+  ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261204/48a103309a8f1.png": {
+  "file": "48a103309a8f1.webp",
+  "orig": [
+   747,
+   934,
+   1207094
+  ],
+  "opt": [
+   720,
+   900,
+   46388
+  ]
+ },
+ "https://pub-7ab1b86fbb9c4442971f0a3a7b5adf9f.r2.dev/beautyblossom/notices/beauty-blossom-babitalk-2026/7cc6c4ef-51a3-4831-9995-a866f5f793e2-_-.png": {
+  "file": "7cc6c4ef-51a3-4831-9995-a866f5f793e2-_-.webp",
+  "orig": [
+   1080,
+   1350,
+   2439430
+  ],
+  "opt": [
+   720,
+   900,
+   51772
+  ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261203/c9717f9ca124d.jpg": {
+  "file": "c9717f9ca124d.webp",
+  "orig": [
+   747,
+   934,
+   129052
+  ],
+  "opt": [
+   720,
+   900,
+   49112
+  ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261203/cbde7181d6ca6.jpg": {
+  "file": "cbde7181d6ca6.webp",
+  "orig": [
+   747,
+   934,
+   131879
+  ],
+  "opt": [
+   720,
+   900,
+   51166
+  ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261204/d7dbc6734b90a.png": {
+  "file": "d7dbc6734b90a.webp",
+  "orig": [
+   747,
+   934,
+   1208688
+  ],
+  "opt": [
+   720,
+   900,
+   46362
+  ]
  }
 }
