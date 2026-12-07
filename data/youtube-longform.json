@@ -4,6 +4,14 @@
  "source": "youtube-data-api",
  "videos": [
   {
+   "id": "--FvCJXnwAg",
+   "title": "매일 하는 면도가 피부를 망치는 이유 | 남자 수염 제모",
+   "published": "2026-12-03T11:00:32Z",
+   "duration": "6:35",
+   "thumb": "https://i.ytimg.com/vi/--FvCJXnwAg/maxresdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=--FvCJXnwAg"
+  },
+  {
    "id": "fAIWtnDzO3Y",
    "title": "뷰티블라썸의원 | 당신의 하루를 빛나게, Where Your Beauty Blossoms 🌸 합정역 피부과",
    "published": "2026-11-27T00:47:50Z",
@@ -154,16 +162,8 @@
    "duration": "6:21",
    "thumb": "https://i.ytimg.com/vi/F08HTwWXb6A/maxresdefault.jpg",
    "url": "https://www.youtube.com/watch?v=F08HTwWXb6A"
-  },
-  {
-   "id": "nyGxPL2LOhU",
-   "title": "당신만의 아름다움을 설계합니다 | 뷰티블라썸의원",
-   "published": "2026-05-27T07:30:04Z",
-   "duration": "2:10",
-   "thumb": "https://i.ytimg.com/vi/nyGxPL2LOhU/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=nyGxPL2LOhU"
   }
  ],
- "updated": "2026-11-30T03:45:41.040Z",
+ "updated": "2026-12-07T03:45:40.928Z",
  "stale": false
 }
