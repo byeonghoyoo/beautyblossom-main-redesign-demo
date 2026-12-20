@@ -13687,5 +13687,83 @@
    900,
    51360
   ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261220/813dd15b12bc6.jpg": {
+  "file": "813dd15b12bc6.webp",
+  "orig": [
+   747,
+   934,
+   135501
+  ],
+  "opt": [
+   720,
+   900,
+   42388
+  ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261220/82b821eda8ff8.jpg": {
+  "file": "82b821eda8ff8.webp",
+  "orig": [
+   747,
+   934,
+   145149
+  ],
+  "opt": [
+   720,
+   900,
+   46312
+  ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261220/acfb174b68723.jpg": {
+  "file": "acfb174b68723.webp",
+  "orig": [
+   747,
+   934,
+   152129
+  ],
+  "opt": [
+   720,
+   900,
+   51074
+  ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261220/d1fd2ab922ee5.jpg": {
+  "file": "d1fd2ab922ee5.webp",
+  "orig": [
+   747,
+   934,
+   155975
+  ],
+  "opt": [
+   720,
+   900,
+   49832
+  ]
+ },
+ "https://cdn.beautyblossomth.kr/hk/common/hk-2026-12-fil12a-02-r1220-mxv9cpcrmfl-w800.webp": {
+  "file": "hk-2026-12-fil12a-02-r1220-mxv9cpcrmfl-w800.webp",
+  "orig": [
+   800,
+   1000,
+   68006
+  ],
+  "opt": [
+   720,
+   900,
+   54550
+  ]
+ },
+ "https://cdn.beautyblossomth.kr/hk/common/hk-2026-12-hkt12-01-r1220b-mxvaagym8wp-w800.webp": {
+  "file": "hk-2026-12-hkt12-01-r1220b-mxvaagym8wp-w800.webp",
+  "orig": [
+   800,
+   1000,
+   78888
+  ],
+  "opt": [
+   720,
+   900,
+   62578
+  ]
  }
 }
