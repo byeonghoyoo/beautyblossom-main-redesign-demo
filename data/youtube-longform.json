@@ -1,15 +1,51 @@
 {
  "channelId": "UCjqwHrk39tox9ToJDiuj5Iw",
- "channelUrl": "https://www.youtube.com/@K-BeautyBlossom",
+ "channelUrl": "https://www.youtube.com/@K-BeautyBlossom/videos",
  "source": "youtube-data-api",
  "videos": [
+  {
+   "id": "ULYPNq6QTVA",
+   "title": "요즘 핫한 스킨부스터, 리쥬란 쥬베룩 차이 원장님께 대신 물어봤습니다",
+   "published": "2026-12-24T09:30:19Z",
+   "duration": "8:58",
+   "thumb": "https://i.ytimg.com/vi/ULYPNq6QTVA/maxresdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=ULYPNq6QTVA",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/ULYPNq6QTVA/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/ULYPNq6QTVA/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/ULYPNq6QTVA/maxresdefault.jpg"
+    }
+   ]
+  },
   {
    "id": "--FvCJXnwAg",
    "title": "매일 하는 면도가 피부를 망치는 이유 | 남자 수염 제모",
    "published": "2026-12-03T11:00:32Z",
    "duration": "6:35",
    "thumb": "https://i.ytimg.com/vi/--FvCJXnwAg/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=--FvCJXnwAg"
+   "url": "https://www.youtube.com/watch?v=--FvCJXnwAg",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/--FvCJXnwAg/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/--FvCJXnwAg/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/--FvCJXnwAg/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "fAIWtnDzO3Y",
@@ -17,7 +53,21 @@
    "published": "2026-11-27T00:47:50Z",
    "duration": "0:31",
    "thumb": "https://i.ytimg.com/vi/fAIWtnDzO3Y/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=fAIWtnDzO3Y"
+   "url": "https://www.youtube.com/watch?v=fAIWtnDzO3Y",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/fAIWtnDzO3Y/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/fAIWtnDzO3Y/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/fAIWtnDzO3Y/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "repZWsTh5Zw",
@@ -25,7 +75,21 @@
    "published": "2026-11-22T11:00:29Z",
    "duration": "12:20",
    "thumb": "https://i.ytimg.com/vi/repZWsTh5Zw/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=repZWsTh5Zw"
+   "url": "https://www.youtube.com/watch?v=repZWsTh5Zw",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/repZWsTh5Zw/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/repZWsTh5Zw/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/repZWsTh5Zw/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "UWzkb7BzKRs",
@@ -33,7 +97,21 @@
    "published": "2026-11-07T11:00:04Z",
    "duration": "3:29",
    "thumb": "https://i.ytimg.com/vi/UWzkb7BzKRs/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=UWzkb7BzKRs"
+   "url": "https://www.youtube.com/watch?v=UWzkb7BzKRs",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/UWzkb7BzKRs/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/UWzkb7BzKRs/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/UWzkb7BzKRs/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "EYVjIAXDX1w",
@@ -41,7 +119,21 @@
    "published": "2026-11-04T09:45:10Z",
    "duration": "6:07",
    "thumb": "https://i.ytimg.com/vi/EYVjIAXDX1w/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=EYVjIAXDX1w"
+   "url": "https://www.youtube.com/watch?v=EYVjIAXDX1w",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/EYVjIAXDX1w/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/EYVjIAXDX1w/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/EYVjIAXDX1w/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "5d6YJld7e6A",
@@ -49,7 +141,21 @@
    "published": "2026-10-17T08:30:26Z",
    "duration": "4:27",
    "thumb": "https://i.ytimg.com/vi/5d6YJld7e6A/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=5d6YJld7e6A"
+   "url": "https://www.youtube.com/watch?v=5d6YJld7e6A",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/5d6YJld7e6A/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/5d6YJld7e6A/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/5d6YJld7e6A/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "2XXbmRHbMK0",
@@ -57,7 +163,21 @@
    "published": "2026-10-15T09:30:37Z",
    "duration": "4:58",
    "thumb": "https://i.ytimg.com/vi/2XXbmRHbMK0/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=2XXbmRHbMK0"
+   "url": "https://www.youtube.com/watch?v=2XXbmRHbMK0",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/2XXbmRHbMK0/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/2XXbmRHbMK0/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/2XXbmRHbMK0/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "Sba2bdSfc7I",
@@ -65,7 +185,21 @@
    "published": "2026-10-06T03:00:17Z",
    "duration": "3:37",
    "thumb": "https://i.ytimg.com/vi/Sba2bdSfc7I/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Sba2bdSfc7I"
+   "url": "https://www.youtube.com/watch?v=Sba2bdSfc7I",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/Sba2bdSfc7I/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/Sba2bdSfc7I/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/Sba2bdSfc7I/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "HUw4lG0tiMg",
@@ -73,7 +207,21 @@
    "published": "2026-09-30T09:30:25Z",
    "duration": "1:55",
    "thumb": "https://i.ytimg.com/vi/HUw4lG0tiMg/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=HUw4lG0tiMg"
+   "url": "https://www.youtube.com/watch?v=HUw4lG0tiMg",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/HUw4lG0tiMg/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/HUw4lG0tiMg/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/HUw4lG0tiMg/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "WLX5klkpcbs",
@@ -81,7 +229,21 @@
    "published": "2026-09-29T08:30:08Z",
    "duration": "5:38",
    "thumb": "https://i.ytimg.com/vi/WLX5klkpcbs/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=WLX5klkpcbs"
+   "url": "https://www.youtube.com/watch?v=WLX5klkpcbs",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/WLX5klkpcbs/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/WLX5klkpcbs/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/WLX5klkpcbs/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "Ou7Xx0x5a-U",
@@ -89,7 +251,21 @@
    "published": "2026-09-22T11:00:29Z",
    "duration": "6:35",
    "thumb": "https://i.ytimg.com/vi/Ou7Xx0x5a-U/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Ou7Xx0x5a-U"
+   "url": "https://www.youtube.com/watch?v=Ou7Xx0x5a-U",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/Ou7Xx0x5a-U/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/Ou7Xx0x5a-U/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/Ou7Xx0x5a-U/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "ciABbQvCSXo",
@@ -97,7 +273,21 @@
    "published": "2026-09-16T11:00:15Z",
    "duration": "3:11",
    "thumb": "https://i.ytimg.com/vi/ciABbQvCSXo/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=ciABbQvCSXo"
+   "url": "https://www.youtube.com/watch?v=ciABbQvCSXo",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/ciABbQvCSXo/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/ciABbQvCSXo/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/ciABbQvCSXo/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "5GRDME_WTl4",
@@ -105,7 +295,21 @@
    "published": "2026-09-10T09:30:25Z",
    "duration": "3:06",
    "thumb": "https://i.ytimg.com/vi/5GRDME_WTl4/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=5GRDME_WTl4"
+   "url": "https://www.youtube.com/watch?v=5GRDME_WTl4",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/5GRDME_WTl4/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/5GRDME_WTl4/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/5GRDME_WTl4/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "fq8q3uKXV6Q",
@@ -113,7 +317,21 @@
    "published": "2026-09-05T06:00:21Z",
    "duration": "3:29",
    "thumb": "https://i.ytimg.com/vi/fq8q3uKXV6Q/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=fq8q3uKXV6Q"
+   "url": "https://www.youtube.com/watch?v=fq8q3uKXV6Q",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/fq8q3uKXV6Q/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/fq8q3uKXV6Q/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/fq8q3uKXV6Q/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "JMaSuPOcnSY",
@@ -121,7 +339,21 @@
    "published": "2026-08-31T05:28:03Z",
    "duration": "3:15",
    "thumb": "https://i.ytimg.com/vi/JMaSuPOcnSY/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=JMaSuPOcnSY"
+   "url": "https://www.youtube.com/watch?v=JMaSuPOcnSY",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/JMaSuPOcnSY/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/JMaSuPOcnSY/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/JMaSuPOcnSY/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "VhbE7rRpSds",
@@ -129,7 +361,21 @@
    "published": "2026-08-26T11:30:06Z",
    "duration": "4:10",
    "thumb": "https://i.ytimg.com/vi/VhbE7rRpSds/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=VhbE7rRpSds"
+   "url": "https://www.youtube.com/watch?v=VhbE7rRpSds",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/VhbE7rRpSds/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/VhbE7rRpSds/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/VhbE7rRpSds/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "-UyoFXeksD8",
@@ -137,7 +383,21 @@
    "published": "2026-08-24T08:30:27Z",
    "duration": "4:06",
    "thumb": "https://i.ytimg.com/vi/-UyoFXeksD8/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=-UyoFXeksD8"
+   "url": "https://www.youtube.com/watch?v=-UyoFXeksD8",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/-UyoFXeksD8/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/-UyoFXeksD8/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/-UyoFXeksD8/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "SfocFEnc0co",
@@ -145,7 +405,21 @@
    "published": "2026-07-29T07:30:03Z",
    "duration": "6:02",
    "thumb": "https://i.ytimg.com/vi/SfocFEnc0co/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=SfocFEnc0co"
+   "url": "https://www.youtube.com/watch?v=SfocFEnc0co",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/SfocFEnc0co/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/SfocFEnc0co/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/SfocFEnc0co/maxresdefault.jpg"
+    }
+   ]
   },
   {
    "id": "OXkYKiYeXXs",
@@ -153,17 +427,23 @@
    "published": "2026-07-15T07:30:30Z",
    "duration": "3:56",
    "thumb": "https://i.ytimg.com/vi/OXkYKiYeXXs/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=OXkYKiYeXXs"
-  },
-  {
-   "id": "F08HTwWXb6A",
-   "title": "원장님이 엄마한테 직접 해드렸습니다 | 덴서티+리니어지 처진 얼굴 리프팅 #덴서티 #리니어지",
-   "published": "2026-06-19T08:00:39Z",
-   "duration": "6:21",
-   "thumb": "https://i.ytimg.com/vi/F08HTwWXb6A/maxresdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=F08HTwWXb6A"
+   "url": "https://www.youtube.com/watch?v=OXkYKiYeXXs",
+   "thumbs": [
+    {
+     "w": 480,
+     "url": "https://i.ytimg.com/vi/OXkYKiYeXXs/hqdefault.jpg"
+    },
+    {
+     "w": 640,
+     "url": "https://i.ytimg.com/vi/OXkYKiYeXXs/sddefault.jpg"
+    },
+    {
+     "w": 1280,
+     "url": "https://i.ytimg.com/vi/OXkYKiYeXXs/maxresdefault.jpg"
+    }
+   ]
   }
  ],
- "updated": "2026-12-07T03:45:40.928Z",
+ "updated": "2026-12-28T02:30:26.174Z",
  "stale": false
 }
