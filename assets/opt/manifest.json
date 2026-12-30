@@ -16066,5 +16066,31 @@
    900,
    47062
   ]
+ },
+ "https://cdn.imweb.me/thumbnail/20261230/1a8a82c953f53.jpg": {
+  "file": "1a8a82c953f53.webp",
+  "orig": [
+   1067,
+   1334,
+   248341
+  ],
+  "opt": [
+   720,
+   900,
+   44482
+  ]
+ },
+ "https://cdn.beautyblossomth.kr/hk/common/hk-2027-01-a2hero-01-my9vcwh2k6i-w800.webp": {
+  "file": "hk-2027-01-a2hero-01-my9vcwh2k6i-w800.webp",
+  "orig": [
+   800,
+   1000,
+   50536
+  ],
+  "opt": [
+   720,
+   900,
+   41366
+  ]
  }
 }
